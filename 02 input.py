@@ -1,0 +1,5 @@
+fname=input("what is your name")
+surname=input("surname")
+year_of_birth=input("year of birth")
+Cyear=input("current year")
+print(f"Hello {fname} {surname} you were born in {year_of_birth}, current year is{Cyear}")
